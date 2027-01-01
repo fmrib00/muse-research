@@ -44,16 +44,16 @@ Muse 會讀這個儲存庫、建好空間。空間只裝一種語言，就是你
 
 ## 使用畫面
 
-截圖是簡體中文版，繁體中文版的版面相同。
+介面是繁體中文。圖中的研究是之前用簡體中文做的，更新空間時保留原文，所以卡片內容還是簡體；新的研究會用繁體中文寫。
 
 <table>
 <tr>
-<td width="50%" valign="top" align="center"><img src="images/zh/home.png" alt="輸入題目就開始，做過的研究都在下面"><br><b>首頁</b><br>輸入題目就開始，做過的研究都在下面</td>
-<td width="50%" valign="top" align="center"><img src="images/zh/cover-card.png" alt="先說出最值得研究的問題，下面可以繼續追問"><br><b>封面卡片</b><br>先說出最值得研究的問題，下面可以繼續追問</td>
+<td width="50%" valign="top" align="center"><img src="images/zh-TW/home.png" alt="輸入題目就開始，做過的研究都在下面"><br><b>首頁</b><br>輸入題目就開始，做過的研究都在下面</td>
+<td width="50%" valign="top" align="center"><img src="images/zh-TW/cover-card.png" alt="先說出最值得研究的問題，研究過程折疊成一行"><br><b>封面卡片</b><br>先說出最值得研究的問題，研究過程折疊成一行</td>
 </tr>
 <tr>
-<td width="50%" valign="top" align="center"><img src="images/zh/details.png" alt="展開證據、推理過程和不同說法"><br><b>查看詳情</b><br>展開證據、推理過程和不同說法</td>
-<td width="50%" valign="top" align="center"><img src="images/zh/follow-up.png" alt="自己問一個問題，就接上一張新卡片"><br><b>追問</b><br>自己問一個問題，就接上一張新卡片</td>
+<td width="50%" valign="top" align="center"><img src="images/zh-TW/fact-card.png" alt="右上角標明性質，下面可以繼續追問"><br><b>標「事實」的卡片</b><br>右上角標明性質，下面可以繼續追問</td>
+<td width="50%" valign="top" align="center"><img src="images/zh-TW/inference-card.png" alt="推斷和事實分開標，一眼看得出來"><br><b>標「Muse 的推斷」的卡片</b><br>推斷和事實分開標，一眼看得出來</td>
 </tr>
 </table>
 
