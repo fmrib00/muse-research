@@ -2,7 +2,7 @@
 
 [繁體中文](README.md) · [简体中文](README.zh-CN.md) · English
 
-A prompt you paste into Meta Muse to build your own research Space. Enter any subject and it reads sources, finds the questions worth asking, then leads you deeper one card at a time.
+Send this repository link to Meta Muse and it builds your own research Space. Enter any subject and it reads sources, finds the questions worth asking, then leads you deeper one card at a time.
 
 ## How to use it
 
