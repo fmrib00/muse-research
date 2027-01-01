@@ -42,6 +42,21 @@ Muse 會讀這個儲存庫、建好空間。空間只裝一種語言，就是你
 > [!NOTE]
 > 這是個人做的非官方專案，與 Meta、Muse 沒有關係。儲存庫裡只有提示詞，沒有程式，也不需要 API key。
 
+## 使用畫面
+
+截圖是簡體中文版，繁體中文版的版面相同。
+
+<table>
+<tr>
+<td width="50%" valign="top" align="center"><img src="images/zh/home.png" alt="輸入題目就開始，做過的研究都在下面"><br><b>首頁</b><br>輸入題目就開始，做過的研究都在下面</td>
+<td width="50%" valign="top" align="center"><img src="images/zh/cover-card.png" alt="先說出最值得研究的問題，下面可以繼續追問"><br><b>封面卡片</b><br>先說出最值得研究的問題，下面可以繼續追問</td>
+</tr>
+<tr>
+<td width="50%" valign="top" align="center"><img src="images/zh/details.png" alt="展開證據、推理過程和不同說法"><br><b>查看詳情</b><br>展開證據、推理過程和不同說法</td>
+<td width="50%" valign="top" align="center"><img src="images/zh/follow-up.png" alt="自己問一個問題，就接上一張新卡片"><br><b>追問</b><br>自己問一個問題，就接上一張新卡片</td>
+</tr>
+</table>
+
 ## 怎麼更新
 
 空間首頁最底部寫著它是哪一版；沒有寫，就是 v1.3 之前裝的。比上面的「目前版本」舊，就在 Muse 裡傳這一句：

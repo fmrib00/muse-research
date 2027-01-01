@@ -42,6 +42,19 @@ Muse 会读这个仓库、建好空间。空间只装一种语言，就是你对
 > [!NOTE]
 > 这是个人做的非官方项目，与 Meta、Muse 没有关系。仓库里只有提示词，没有程序，也不需要 API key。
 
+## 使用画面
+
+<table>
+<tr>
+<td width="50%" valign="top" align="center"><img src="images/zh/home.png" alt="输入题目就开始，做过的研究都在下面"><br><b>首页</b><br>输入题目就开始，做过的研究都在下面</td>
+<td width="50%" valign="top" align="center"><img src="images/zh/cover-card.png" alt="先说出最值得研究的问题，下面可以继续追问"><br><b>封面卡片</b><br>先说出最值得研究的问题，下面可以继续追问</td>
+</tr>
+<tr>
+<td width="50%" valign="top" align="center"><img src="images/zh/details.png" alt="展开证据、推理过程和不同说法"><br><b>查看详情</b><br>展开证据、推理过程和不同说法</td>
+<td width="50%" valign="top" align="center"><img src="images/zh/follow-up.png" alt="自己问一个问题，就接上一张新卡片"><br><b>追问</b><br>自己问一个问题，就接上一张新卡片</td>
+</tr>
+</table>
+
 ## 怎么更新
 
 空间首页最底部写着它是哪一版；没有写，就是 v1.3 之前装的。比上面的「目前版本」旧，就在 Muse 里发这一句：
