@@ -1,6 +1,6 @@
 # Muse Research
 
-[English](README.en.md)
+简体中文 · [繁體中文](README.zh-TW.md) · [English](README.en.md)
 
 一段提示词，贴进 Meta Muse，就能建出一个自己用的研究空间：输入任何题目，它先查资料、找问题，再用一张张卡片带你往下追问。
 
