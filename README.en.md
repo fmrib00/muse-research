@@ -86,7 +86,7 @@ AI makes mistakes. The prompt reduces them but cannot remove them.
 
 ## Changelog
 
-- **v1.4** (2027-01-01): once a study is finished, the six-step process collapses by default; opening a study goes straight to the cards, with the process one tap away.
+- **v1.4** (2027-01-01): once a study is finished, the six-step process collapses by default; opening a study goes straight to the cards, with the process one tap away; while a study runs, finished cards sit above the steps.
 - **v1.3** (2027-01-01): a status card appears as soon as you tap "Start research"; 8 cards in the first round; larger titles on the home page and a redesigned look; the Space shows its version.
 - **v1.2** (2027-01-01): installs one language only, with no language switch; no trial run after building.
 - **v1.1** (2027-01-01): PDF upload removed in favor of pasted excerpts; "About me" saved in the Space settings; ambiguous subjects ask you to choose first.
