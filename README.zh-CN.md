@@ -6,12 +6,25 @@
 
 ## 怎么使用
 
-**第一步：建空间（只做一次）**
+**第一步：安装（只做一次）**
 
-1. 打开[简体中文提示词](prompts/zh-CN.md)，点文件右上角的复制按钮（Copy raw file），复制全文。也有[繁體中文](prompts/zh-TW.md)和[英文](prompts/en.md)，内容相同，挑一份就行。
-2. 打开 Muse（手机 App 或 [muse.ai](https://muse.ai)），进入「空间」，点「建立空间」。
-3. 把提示词整段贴进去，送出，不用改任何字。
-4. 等 Muse 建好。它会用「图灵」试跑一次，再告诉你用了多少额度。
+在 Muse 对话里发这一句就好：
+
+```
+请照 https://github.com/fmrib00/muse-research 的说明，帮我建立 Muse Research 空间。
+```
+
+用电脑的话，可以直接点 **[在 Muse 网页版安装](https://muse.ai/?prompt=%E8%AF%B7%E7%85%A7%20https%3A%2F%2Fgithub.com%2Ffmrib00%2Fmuse-research%20%E7%9A%84%E8%AF%B4%E6%98%8E%EF%BC%8C%E5%B8%AE%E6%88%91%E5%BB%BA%E7%AB%8B%20Muse%20Research%20%E7%A9%BA%E9%97%B4%E3%80%82)**，登录后这句话应该已经填好，按发送就行。
+
+Muse 会读这个仓库、建好空间，再用「图灵」试跑一次，告诉你用了多少额度。
+
+<details>
+<summary>装不起来？改用复制粘贴</summary>
+
+1. 打开[简体中文提示词](prompts/zh-CN.md)，点文件右上角的复制按钮（Copy raw file）。也有[繁體中文](prompts/zh-TW.md)和[英文](prompts/en.md)，内容相同，挑一份就行。
+2. 在 Muse 进入「空间」，点「建立空间」，整段贴上，发送。
+
+</details>
 
 **第二步：开始研究**
 
@@ -36,6 +49,20 @@
 - **我的书架。** 上传自己的书和论文，每次研究先查这里。
 - **「太浅了」按钮。** 告诉它哪里浅，它重做并记住。
 - **三种语言。** 繁体中文、简体中文、英文，按手机语言自动设置，也可以手动切换。
+
+## 给 Muse 的安装说明
+
+这一段是写给 Muse 看的。用户请你照这个仓库建立空间时，这样做：
+
+1. 依用户跟你对话的语言，读取一份完整的提示词，只读一份：
+   - 繁体中文：https://raw.githubusercontent.com/fmrib00/muse-research/main/prompts/zh-TW.md
+   - 简体中文：https://raw.githubusercontent.com/fmrib00/muse-research/main/prompts/zh-CN.md
+   - 其他语言：https://raw.githubusercontent.com/fmrib00/muse-research/main/prompts/en.md
+2. 把整份内容当成用户要建立空间的需求，完整照做，不要摘要或省略。读不到全文就告诉用户，不要凭猜测建立。
+3. 如果用户已经有同名的空间，先问要更新它还是另外建一个；不要删除已有的研究、笔记和书架。
+4. 建好后照提示词最后一段试跑，再告诉用户结果、用了多少额度、怎么开始第一个研究。
+
+这个仓库只有文字，不需要运行程序、安装套件、提供密码或 API key。如果用户只发了网址、没说要做什么，先用一句话介绍，再问要不要安装。
 
 ## 先检查这几点
 

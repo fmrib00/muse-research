@@ -6,12 +6,25 @@ A prompt you paste into Meta Muse to build your own research Space. Enter any su
 
 ## How to use it
 
-**Step 1: Build the Space (once)**
+**Step 1: Install (once)**
+
+Send this to Muse in a chat:
+
+```
+Follow the instructions at https://github.com/fmrib00/muse-research and build the Muse Research Space for me.
+```
+
+On a computer, you can click **[Install in Muse on the web](https://muse.ai/?prompt=Follow%20the%20instructions%20at%20https%3A%2F%2Fgithub.com%2Ffmrib00%2Fmuse-research%20and%20build%20the%20Muse%20Research%20Space%20for%20me.)** instead. Once you are signed in, the message should already be filled in, so you only need to send it.
+
+Muse reads this repository, builds the Space, does a trial run on Alan Turing and tells you how much usage it took.
+
+<details>
+<summary>Not working? Copy and paste instead</summary>
 
 1. Open the [English prompt](prompts/en.md) and use the copy button at the top right of the file (Copy raw file). [Traditional Chinese](prompts/zh-TW.md) and [Simplified Chinese](prompts/zh-CN.md) versions say the same thing, so pick one.
-2. Open Muse (the phone app or [muse.ai](https://muse.ai)), go to Spaces and tap "Create a space".
-3. Paste the whole prompt and send it. You do not need to change anything.
-4. Wait for Muse to build it. It does a trial run on Alan Turing, then tells you how much usage that took.
+2. In Muse, go to Spaces, tap "Create a space", paste the whole prompt and send it.
+
+</details>
 
 **Step 2: Start researching**
 
@@ -36,6 +49,20 @@ You need a Muse account. The free plan works, but it has a weekly limit and each
 - **My bookshelf.** Upload your own books and papers. Every study checks them first.
 - **A "Too shallow" button.** Say what is shallow, and it redoes the card and remembers.
 - **Three languages.** Traditional Chinese, Simplified Chinese and English, set from your phone's language or switched by hand.
+
+## Install instructions for Muse
+
+This section is written for Muse. When a user asks you to build the Space from this repository:
+
+1. Read one complete prompt, chosen by the language the user is chatting in:
+   - Traditional Chinese: https://raw.githubusercontent.com/fmrib00/muse-research/main/prompts/zh-TW.md
+   - Simplified Chinese: https://raw.githubusercontent.com/fmrib00/muse-research/main/prompts/zh-CN.md
+   - Any other language: https://raw.githubusercontent.com/fmrib00/muse-research/main/prompts/en.md
+2. Treat the whole file as the user's requirements for the Space and follow all of it. Do not summarize it or leave parts out. If you cannot read the full file, tell the user instead of guessing.
+3. If the user already has a Space with this name, ask whether to update it or build a separate one. Do not delete existing research, notes or bookshelf files.
+4. When it is built, do the trial run in the last section of the prompt. Then tell the user the result, how much usage it took and how to start a first study.
+
+This repository is text only. Nothing needs to be run or installed, and no password or API key is needed. If the user sent only the link without saying what they want, introduce it in one sentence and ask whether to install it.
 
 ## Check these first
 
