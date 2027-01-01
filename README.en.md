@@ -4,16 +4,28 @@
 
 A prompt you paste into Meta Muse to build your own research Space. Enter any subject and it reads sources, finds the questions worth asking, then leads you deeper one card at a time.
 
-> [!NOTE]
-> This is a personal, unofficial project with no connection to Meta or Muse. The repository contains prompts only: no code, and no API key needed.
-
 ## How to use it
 
-1. Open the prompt in one language and copy all of it: [English](prompts/en.md), [繁體中文](prompts/zh-TW.md), [简体中文](prompts/zh-CN.md). All three say the same thing, and each builds a Space that supports all three languages.
-2. In Muse, choose "Create a space", paste and send.
-3. When it is built, Muse does a trial run on Alan Turing and tells you how much usage it took.
+**Step 1: Build the Space (once)**
 
-You need a Muse account. The free plan has a weekly limit, and each study reads many sources, so it uses part of it.
+1. Open the [English prompt](prompts/en.md) and use the copy button at the top right of the file (Copy raw file). [Traditional Chinese](prompts/zh-TW.md) and [Simplified Chinese](prompts/zh-CN.md) versions say the same thing, so pick one.
+2. Open Muse (the phone app or [muse.ai](https://muse.ai)), go to Spaces and tap "Create a space".
+3. Paste the whole prompt and send it. You do not need to change anything.
+4. Wait for Muse to build it. It does a trial run on Alan Turing, then tells you how much usage that took.
+
+**Step 2: Start researching**
+
+1. Open the "Muse Research" Space and type a subject under "What do you want to research?", such as "Ada Lovelace", "the steam engine" or "why Venice declined".
+2. Tap "Start research". It reads many sources, so this takes a while. Each card appears as soon as it is ready.
+3. Swipe through the cards, and tap "View details" for the evidence and sources.
+4. Tap a follow-up question under a card, or type your own, to add a new card. If a card feels thin, tap "Too shallow".
+
+To go deeper, upload related books or papers to "My bookshelf" before you tap "Start research".
+
+You need a Muse account. The free plan works, but it has a weekly limit and each study uses part of it.
+
+> [!NOTE]
+> This is a personal, unofficial project with no connection to Meta or Muse. The repository contains prompts only: no code, and no API key needed.
 
 ## What it does
 
