@@ -1,6 +1,6 @@
 # Muse Research
 
-[简体中文](README.md) · [繁體中文](README.zh-TW.md) · English
+[繁體中文](README.md) · [简体中文](README.zh-CN.md) · English
 
 A prompt you paste into Meta Muse to build your own research Space. Enter any subject and it reads sources, finds the questions worth asking, then leads you deeper one card at a time.
 
