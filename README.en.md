@@ -29,7 +29,7 @@ Muse reads this repository and builds the Space. The Space installs in one langu
 **Step 2: Start researching**
 
 1. Open the "Muse Research" Space and type a subject under "What do you want to research?", such as "Ada Lovelace", "the steam engine" or "why Venice declined".
-2. Tap "Start research". It reads many sources, so this takes a while. Each card appears as soon as it is ready.
+2. Tap "Start research". A status card for the study appears right away below the input and shows the current step. It reads many sources, so this takes a while. Each card appears as soon as it is ready.
 3. Swipe through the cards, and tap "View details" for the evidence and sources.
 4. Tap a follow-up question under a card, or type your own, to add a new card. If a card feels thin, tap "Too shallow".
 
@@ -43,6 +43,7 @@ You need a Muse account. Each study uses part of your usage allowance, which dep
 ## What it does
 
 - **No category to pick.** It decides which aspects a subject covers (people, technology, history and so on), makes cards for each, and adds cross-aspect cards that connect them.
+- **8 cards in the first round.** 1 cover, 6 content cards and 1 "Still unclear". For more, tap a follow-up or a question that was not chosen.
 - **Research before cards.** Six steps: decide aspects, find sources, list them, find questions, write cards, find errors.
 - **A source for every fact.** If it finds nothing, it says so. Cards are marked as fact, interpretation, disputed or inference.
 - **Keep asking.** Each card has follow-up questions, and you can ask your own. Each answer becomes a new card.

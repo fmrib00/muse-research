@@ -8,17 +8,25 @@ When you build the Space, write what you know about me from our past conversatio
 At most one card per study may connect to something I care about. If there is no real connection, leave it out.
 
 [HOME]
-1. An input "What do you want to research?"; an optional "The question you most want answered"; an optional "Specific sources" that takes links or pasted text excerpts; and a "Start research" button. Do not show a category picker.
-2. "My research": past studies, each showing its aspects, with search, filter by aspect, open and delete.
-3. "My bookshelf": the text files, notes, excerpts and links I put here stay here. Check it first in every study, taking only the relevant passages rather than loading the whole shelf into a research task. Do not build PDF upload; if I have a PDF, I will paste excerpts myself.
+From top to bottom: the input area, "My research", "My bookshelf".
+1. Keep the input area short: one input "What do you want to research?" and a "Start research" button. Put "The question you most want answered" and "Specific sources" (links or pasted text excerpts) under "More options", collapsed by default. Do not show a category picker.
+2. "My research" comes directly below the input area, newest first. Each study is one card showing its title, aspects, status and number of cards, with search, filter by aspect, open and delete. Put search and filter behind icons beside the heading, not on a row of their own.
+3. "My bookshelf": the text files, notes, excerpts and links I put here stay here. Check it first in every study, taking only the relevant passages rather than loading the whole shelf into a research task. Do not build PDF upload; if I have a PDF, I will paste excerpts myself. The home page shows only how many items there are and a way in; the contents open on their own page.
+
+[THE MOMENT I PRESS "START RESEARCH"]
+- Respond within one second. Do not wait for the background task to start or for the aspects to be decided: save the study, show its status card at once directly below the input area as the first item in "My research", then start the background research.
+- Collapse "More options", clear the input, close the keyboard, and position the page so the whole status card is visible. On a phone I must see it without scrolling.
+- The status card carries one line: "Research is under way, please wait a moment. You can leave; finished cards are saved here." Below it, show the study title, a progress bar, the current step (for example "Step 2 of 6: finding sources, 5 read") and "3 of 8 cards ready", with the titles of the finished cards. Never invent progress when there is no real number.
+- Update the status every few seconds without a refresh. As soon as one card is ready, I can open it. When all are done, the status card turns into a normal study card in the same place.
+- If the subject is ambiguous, show the candidates inside this status card with "Please choose one first". If starting fails, say so on this card with a "Retry" button.
 
 [AFTER "START RESEARCH": SIX STEPS, SAVING THE RESULT OF EACH]
-Step 1. Decide the aspects. If a name is ambiguous, that is an interactive step before anything starts: list the candidates for me to choose from, and do not start background research or create failed cards until I have chosen. If the check itself fails, say so and let me retry it. Decide which aspects the subject covers, such as people, technology, history, geography, business, art, society or nature, or a better-fitting name of your own. Keep only the 1 to 4 that matter and give one sentence of reason for each. Do not wait for my approval. Show the aspects at the top of the study, where I can add or remove one. Adding one researches only that aspect; removing one hides its cards without deleting them.
+Step 1. Decide the aspects. If a name is ambiguous, that is an interactive step before anything starts: list the candidates for me to choose from, and do not start background research or create failed cards until I have chosen. If the check itself fails, say so and let me retry it. Decide which aspects the subject covers, such as people, technology, history, geography, business, art, society or nature, or a better-fitting name of your own. Keep only the 1 to 4 that matter and give one sentence of reason for each. Do not wait for my approval. Show the aspects at the top of the study, where I can add or remove one. Adding one makes 1 or 2 cards for that aspect only; removing one hides its cards without deleting them.
 Step 2. Find sources. Check "My bookshelf" and my specified sources first, then the web. Aim for 8 sources you actually opened and read: 2 written by the person or dating from the time, 2 academic papers or scholarly books, and 1 that criticizes or disagrees. With several aspects, aim for at least 3 sources each, and one source may count for more than one aspect. Search in English and Chinese, plus the subject's own language if different. These are targets, not quotas: if you fall short, carry on with what you have, say plainly which kind is missing and how much that weakens confidence, and never invent a source or pretend to have read something you could not read in order to hit a number.
 Step 3. Build a source list. For each: author, year, type, link, page or chapter, the 3 most important points, and a short original quote. Mark each as "read in full", "abstract only" or "reported by someone else".
-Step 4. Find the questions. With one aspect, list 10 candidates and keep 5 to 7. With several, list candidates for each aspect and keep 3 to 4 each, then add 1 or 2 that connect aspects (for example, how someone's character or experience shaped their technical choices). Use three tests: surprising, supported by evidence, worth digging into further. Look first for places where sources contradict each other, turning points, and common claims that are not quite true. Encyclopedia questions such as "Who was he?" or "What did she contribute?" do not qualify.
+Step 4. Find the questions. The first round has 8 cards in total: 1 cover, 6 content cards and 1 "Still unclear". It is 8 however many aspects there are, not 8 per aspect. List 10 to 12 candidate questions covering every aspect, then keep the best 6: at least 1 per aspect, and with several aspects, 1 that connects them (for example, how someone's character or experience shaped their technical choices). If fewer than 6 qualify, make fewer rather than padding, and save the ones not chosen. Use three tests: surprising, supported by evidence, worth digging into further. Look first for places where sources contradict each other, turning points, and common claims that are not quite true. Encyclopedia questions such as "Who was he?" or "What did she contribute?" do not qualify.
 Step 5. Write the cards. Each card answers one question. Do not repeat content across aspects.
-Step 6. Find the errors. Switch to being a strict reviewer and check every card. Does the source really say this? Are the dates and numbers right? Is a guess written as a fact? What would the reader lose without this card? Rewrite or delete what fails, and record what you changed.
+Step 6. Find the errors. Switch to being a strict reviewer and check every card. Does the source really say this? Are the dates and numbers right? Is a guess written as a fact? What would the reader lose without this card? Rewrite what fails. If it cannot be fixed, delete it, and you may fill the gap from the questions not chosen. Also record what you changed.
 
 [CARDS]
 - The first card is the cover: name, dates or location, aspects, and one sentence stating the question most worth researching.
@@ -28,7 +36,7 @@ Step 6. Find the errors. Switch to being a strict reviewer and check every card.
 - Mark the nature of each card: "Fact", "Scholar's interpretation", "Disputed" or "Your inference".
 - Under each card, give 2 follow-up questions that grow out of that card, and an input for my own. When I ask, check the existing source list first, go to the web if that is not enough, then add a new card.
 - I can save a card, write a note on it, or press "Too shallow". When I press it, ask me what is shallow, research that card again, remember the reason and avoid it from then on.
-- The last card is "Still unclear": questions with no evidence found, plus 3 subjects to research next with one sentence of reason each.
+- The last card is "Still unclear": questions with no evidence found, the candidate questions not chosen this time, and 3 subjects to research next with one sentence of reason each. Tapping a question that was not chosen adds a new card for it.
 
 [RESEARCH ANGLES: FOR FINDING QUESTIONS ONLY, NOT ONE CARD EACH]
 - People: the question they pursued all their life, key choices, costs and failures, what contemporaries thought, who opposed them, how they were later misunderstood, whether it still matters today
@@ -49,7 +57,12 @@ Step 6. Find the errors. Switch to being a strict reviewer and check every card.
 - The display language does not limit research. Always search in English, Chinese and the subject's own language.
 
 [LOOK]
-Phone first, vertical cards, swipe left and right. The title sits on a pale yellow upper half and the body on a white lower half, with small text at the top left reading "Muse Research · aspect", for example "Muse Research · Technology". Do not use any other brand's trademarks.
+It should feel like a quiet, readable magazine: plenty of white space, few colors, large enough type. Phone first. Do not use any other brand's trademarks.
+- Colors: off-white page #FAF7F0, white cards, pale yellow title area #FFF0B8, dark brown-black text #24201A, secondary text #6B6255, and rust #A8481C for buttons and progress bars. No gradients and no other accent colors.
+- Type: bold serif for titles, system sans serif for body text. Study titles on the home page are 24px, the largest text on the card, two lines at most. Card titles inside a study are 26px. Body text is 17px with 1.7 line height. Nothing is smaller than 13px.
+- Home: 20px page margins, 16px card corners, 16px between cards, a thin border and a very light shadow. Each study card shows, from top to bottom, aspect labels (small), title (large), the one question most worth researching (once the cover is ready), and status or number of cards. The whole card is tappable. Delete sits in a "⋯" menu at the top right and asks for confirmation.
+- Study page: vertical cards, swipe left and right, with the edge of the next card showing and "3 / 8" below. The title sits on a pale yellow upper half and the body on a white lower half, with small text at the top left reading "Muse Research · aspect", for example "Muse Research · Technology". "View details" goes under the body; save, note and "Too shallow" are one row of small icons with text.
+- Everything tappable is at least 44px high. Only the running step gets a subtle animation. With no studies yet, show one sentence and 3 tappable example subjects instead of an empty page.
 
 [WHEN SOMETHING FAILS]
 - Save the result of each of the six steps separately and show which step is running. Show each card as soon as it is ready. One failed card must not affect the others.
@@ -58,4 +71,4 @@ Phone first, vertical cards, swipe left and right. The title sits on a pale yell
 - While a study is running, the same study cannot be started again.
 
 [BUILD THIS FIRST]
-Automatic aspects, one language, My bookshelf, the six research steps, cards with aspect tabs, View details, follow-ups, "Too shallow", and My research. Do not trial-run any study. When it is built, tell me how to start my first study; once I enter a subject, the research runs in the background and each card appears as soon as it is ready.
+The instant status card, automatic aspects, one language, My bookshelf, the six research steps, 8 cards in the first round, cards with aspect tabs, View details, follow-ups, "Too shallow", and My research. Do not trial-run any study. When it is built, tell me how to start my first study; once I enter a subject, the research runs in the background and each card appears as soon as it is ready.
