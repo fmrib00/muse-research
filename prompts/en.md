@@ -1,5 +1,7 @@
 I want to build a Space called "Muse Research", for my own use only.
 
+Prompt version: v1.3. Save the version number in the Space settings and show "Muse Research v1.3" in small text at the very bottom of the home page. When you later update the Space from a newer prompt, change the number only after the update is finished.
+
 [PURPOSE]
 I type in a research goal. Any subject is fine and I never pick a category. You decide which aspects it covers, read sources and look for questions the way a researcher would, then lead me deeper one card at a time. The goal is not to introduce a person or event. It is to show me a view I did not already have, and one that holds up.
 

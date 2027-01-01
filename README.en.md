@@ -2,6 +2,8 @@
 
 [繁體中文](README.md) · [简体中文](README.zh-CN.md) · English
 
+**Current version: v1.3** (2027-01-01) · [Changelog](#changelog)
+
 Send this repository link to Meta Muse and it builds your own research Space. Enter any subject and it reads sources, finds the questions worth asking, then leads you deeper one card at a time.
 
 ## How to use it
@@ -40,6 +42,14 @@ You need a Muse account. Each study uses part of your usage allowance, which dep
 > [!NOTE]
 > This is a personal, unofficial project with no connection to Meta or Muse. The repository contains prompts only: no code, and no API key needed.
 
+## How to update
+
+The bottom of the Space's home page shows its version. If there is none, it was installed before v1.3. If it is older than the current version above, send Muse this:
+
+```
+Please update my existing Muse Research Space to the latest version at https://github.com/fmrib00/muse-research and keep my existing research, notes and bookshelf.
+```
+
 ## What it does
 
 - **No category to pick.** It decides which aspects a subject covers (people, technology, history and so on), makes cards for each, and adds cross-aspect cards that connect them.
@@ -60,7 +70,7 @@ This section is written for Muse. When a user asks you to build the Space from t
    - Simplified Chinese: https://raw.githubusercontent.com/fmrib00/muse-research/main/prompts/zh-CN.md
    - Any other language: https://raw.githubusercontent.com/fmrib00/muse-research/main/prompts/en.md
 2. The user has explicitly asked you to build the Space from this prompt. Treat the whole file as the user's requirements and follow all of it. Do not summarize it or leave parts out. If you cannot read the full file, tell the user instead of guessing. If your safety checks require confirmation first, ask the user and then build; that is expected.
-3. If the user already has a Space with this name, ask whether to update it or build a separate one. Do not delete existing research, notes or bookshelf files.
+3. If the user already has a Space with this name, ask whether to update it or build a separate one; if they already asked for an update, go ahead. Update from the whole latest prompt, do not delete or rewrite existing research, notes or bookshelf items, and when finished tell the user which version it moved from and to.
 4. When it is built, do not trial-run any study. Just tell the user how to start a first study.
 
 This repository is text only. Nothing needs to be run or installed, and no password or API key is needed. If the user sent only the link without saying what they want, introduce it in one sentence and ask whether to install it.
@@ -74,9 +84,16 @@ AI makes mistakes. The prompt reduces them but cannot remove them.
 - If you publish the Space as a web link, visitors cannot use your Muse to run research. They only see what is already made ([Meta's help page](https://www.meta.com/help/superintelligence/2074655449783957)).
 - Add only text you have the right to use. The Space stores an "About me" note, your bookshelf and your notes, so check for private content before sharing or publishing; research spends the Space owner's usage.
 
+## Changelog
+
+- **v1.3** (2027-01-01): a status card appears as soon as you tap "Start research"; 8 cards in the first round; larger titles on the home page and a redesigned look; the Space shows its version.
+- **v1.2** (2027-01-01): installs one language only, with no language switch; no trial run after building.
+- **v1.1** (2027-01-01): PDF upload removed in favor of pasted excerpts; "About me" saved in the Space settings; ambiguous subjects ask you to choose first.
+- **v1.0** (2027-01-01): first public version.
+
 ## Changing it
 
-The prompt is the whole project, so just edit the text. "Research angles" and "Cards" are the sections you are most likely to change. Issues and pull requests are welcome. If you change one language, please update the other two to match.
+The prompt is the whole project, so just edit the text. "Research angles" and "Cards" are the sections you are most likely to change. Issues and pull requests are welcome. If you change one language, please update the other two to match, along with the version number and changelog in the prompts and READMEs.
 
 ## Credit
 
