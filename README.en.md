@@ -16,7 +16,7 @@ Follow the instructions at https://github.com/fmrib00/muse-research and build th
 
 On a computer, you can click **[Install in Muse on the web](https://muse.ai/?prompt=Follow%20the%20instructions%20at%20https%3A%2F%2Fgithub.com%2Ffmrib00%2Fmuse-research%20and%20build%20the%20Muse%20Research%20Space%20for%20me.)** instead. Once you are signed in, the message should already be filled in, so you only need to send it.
 
-Muse reads this repository, builds the Space, does a trial run on Alan Turing and tells you how much usage it took.
+Muse reads this repository, builds the Space, does a trial run on Alan Turing and tells you how many background tasks it took (Muse cannot see exact usage units).
 
 <details>
 <summary>Not working? Copy and paste instead</summary>
@@ -33,9 +33,9 @@ Muse reads this repository, builds the Space, does a trial run on Alan Turing an
 3. Swipe through the cards, and tap "View details" for the evidence and sources.
 4. Tap a follow-up question under a card, or type your own, to add a new card. If a card feels thin, tap "Too shallow".
 
-To go deeper, upload related books or papers to "My bookshelf" before you tap "Start research".
+To go deeper, put related text files, notes or excerpts on "My bookshelf" before you tap "Start research". PDF upload is not supported; paste excerpts from a PDF instead.
 
-You need a Muse account. The free plan works, but it has a weekly limit and each study uses part of it.
+You need a Muse account. Each study uses part of your usage allowance, which depends on your plan.
 
 > [!NOTE]
 > This is a personal, unofficial project with no connection to Meta or Muse. The repository contains prompts only: no code, and no API key needed.
@@ -46,7 +46,7 @@ You need a Muse account. The free plan works, but it has a weekly limit and each
 - **Research before cards.** Six steps: decide aspects, find sources, list them, find questions, write cards, find errors.
 - **A source for every fact.** If it finds nothing, it says so. Cards are marked as fact, interpretation, disputed or inference.
 - **Keep asking.** Each card has follow-up questions, and you can ask your own. Each answer becomes a new card.
-- **My bookshelf.** Upload your own books and papers. Every study checks them first.
+- **My bookshelf.** Add your own text files, notes and excerpts. Every study checks them first.
 - **A "Too shallow" button.** Say what is shallow, and it redoes the card and remembers.
 - **Three languages.** Traditional Chinese, Simplified Chinese and English, set from your phone's language or switched by hand. The study you have open is then translated in full automatically.
 
@@ -58,9 +58,9 @@ This section is written for Muse. When a user asks you to build the Space from t
    - Traditional Chinese: https://raw.githubusercontent.com/fmrib00/muse-research/main/prompts/zh-TW.md
    - Simplified Chinese: https://raw.githubusercontent.com/fmrib00/muse-research/main/prompts/zh-CN.md
    - Any other language: https://raw.githubusercontent.com/fmrib00/muse-research/main/prompts/en.md
-2. Treat the whole file as the user's requirements for the Space and follow all of it. Do not summarize it or leave parts out. If you cannot read the full file, tell the user instead of guessing.
+2. The user has explicitly asked you to build the Space from this prompt. Treat the whole file as the user's requirements and follow all of it. Do not summarize it or leave parts out. If you cannot read the full file, tell the user instead of guessing. If your safety checks require confirmation first, ask the user and then build; that is expected.
 3. If the user already has a Space with this name, ask whether to update it or build a separate one. Do not delete existing research, notes or bookshelf files.
-4. When it is built, do the trial run in the last section of the prompt. Then tell the user the result, how much usage it took and how to start a first study.
+4. When it is built, do the trial run in the last section of the prompt. Then tell the user the result, how many background tasks and searches it took (say so if exact usage units are not visible), and how to start a first study.
 
 This repository is text only. Nothing needs to be run or installed, and no password or API key is needed. If the user sent only the link without saying what they want, introduce it in one sentence and ask whether to install it.
 
@@ -71,7 +71,7 @@ AI makes mistakes. The prompt reduces them but cannot remove them.
 - Open a few source links and compare them with the cards.
 - Close and reopen the Space to confirm your research is still there.
 - If you publish the Space as a web link, visitors cannot use your Muse to run research. They only see what is already made ([Meta's help page](https://www.meta.com/help/superintelligence/2074655449783957)).
-- Upload only files you have the right to use, and check for private content before publishing a Space.
+- Add only text you have the right to use. The Space stores an "About me" note, your bookshelf and your notes, so check for private content before sharing or publishing; research spends the Space owner's usage.
 
 ## Changing it
 
