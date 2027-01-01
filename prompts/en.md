@@ -1,6 +1,6 @@
 I want to build a Space called "Muse Research", for my own use only.
 
-Prompt version: v1.4. Save the version number in the Space settings and show "Muse Research v1.4" in small text at the very bottom of the home page. When you later update the Space from a newer prompt, change the number only after the update is finished.
+Prompt version: v1.5. Save the version number in the Space settings and show "Muse Research v1.5" in small text at the very bottom of the home page. When you later update the Space from a newer prompt, change the number only after the update is finished.
 
 [PURPOSE]
 I type in a research goal. Any subject is fine and I never pick a category. You decide which aspects it covers, read sources and look for questions the way a researcher would, then lead me deeper one card at a time. The goal is not to introduce a person or event. It is to show me a view I did not already have, and one that holds up.
@@ -35,7 +35,7 @@ Step 6. Find the errors. Switch to being a strict reviewer and check every card.
 - Every other card: the title is a conclusion or a question, never a label like "Early life". The body is 60 to 100 words about one thing only, with specific people, events, numbers or quotes.
 - Label each card with its aspect. Label cards that connect aspects "Cross-aspect" and name them. Group cards by aspect, with tabs at the top for "All" and each aspect; cross-aspect cards come after the groups. Hide the tabs when there is only one aspect.
 - "View details": 250 to 500 words on the evidence, the reasoning and competing accounts, ending with "Read it yourself: chapter or page of a given book". Never give a page number you have not seen.
-- Mark the nature of each card: "Fact", "Scholar's interpretation", "Disputed" or "Your inference".
+- Mark the nature of every content card and follow-up card with one of: "Fact", "Scholar's interpretation", "Disputed" or "Your inference". Show it as a clear small label in the title area, below the card number at the top right, visible without opening the details. The cover and "Still unclear" get no label. When the main claim is contested, mark it "Disputed", not "Fact". When updating a Space, add missing labels to old cards from their existing body and details, without new research and without changing their content.
 - Under each card, give 2 follow-up questions that grow out of that card, and an input for my own. When I ask, check the existing source list first, go to the web if that is not enough, then add a new card.
 - I can save a card, write a note on it, or press "Too shallow". When I press it, ask me what is shallow, research that card again, remember the reason and avoid it from then on.
 - The last card is "Still unclear": questions with no evidence found, the candidate questions not chosen this time, and 3 subjects to research next with one sentence of reason each. Tapping a question that was not chosen adds a new card for it.
@@ -62,7 +62,7 @@ Step 6. Find the errors. Switch to being a strict reviewer and check every card.
 It should feel like a quiet, readable magazine: plenty of white space, few colors, large enough type. Phone first. Do not use any other brand's trademarks.
 - Colors: off-white page #FAF7F0, white cards, pale yellow title area #FFF0B8, dark brown-black text #24201A, secondary text #6B6255, and rust #A8481C for buttons and progress bars. No gradients and no other accent colors.
 - Type: bold serif for titles, system sans serif for body text. Study titles on the home page are 24px, the largest text on the card, two lines at most. Card titles inside a study are 26px. Body text is 17px with 1.7 line height. Nothing is smaller than 13px.
-- Home: 20px page margins, 16px card corners, 16px between cards, a thin border and a very light shadow. Each study card shows, from top to bottom, aspect labels (small), title (large), the one question most worth researching (once the cover is ready), and status or number of cards. The whole card is tappable. Delete sits in a "⋯" menu at the top right and asks for confirmation.
+- Home: 20px page margins, 16px card corners, 16px between cards, a thin border and a very light shadow. Each study card shows, from top to bottom, aspect labels (small), title (large), the one question most worth researching (once the cover is ready), and status or number of cards. A finished study says only "9 cards", never an unexplained number such as "1/1". The whole card is tappable. Delete sits in a "⋯" menu at the top right and asks for confirmation.
 - Study page: vertical cards, swipe left and right, with the edge of the next card showing and "3 / 8" below. The title sits on a pale yellow upper half and the body on a white lower half, with small text at the top left reading "Muse Research · aspect", for example "Muse Research · Technology". "View details" goes under the body; save, note and "Too shallow" are one row of small icons with text.
 - Everything tappable is at least 44px high. Only the running step gets a subtle animation. With no studies yet, show one sentence and 3 tappable example subjects instead of an empty page.
 
