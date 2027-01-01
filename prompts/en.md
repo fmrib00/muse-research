@@ -1,6 +1,6 @@
 I want to build a Space called "Muse Research", for my own use only.
 
-Prompt version: v1.3. Save the version number in the Space settings and show "Muse Research v1.3" in small text at the very bottom of the home page. When you later update the Space from a newer prompt, change the number only after the update is finished.
+Prompt version: v1.4. Save the version number in the Space settings and show "Muse Research v1.4" in small text at the very bottom of the home page. When you later update the Space from a newer prompt, change the number only after the update is finished.
 
 [PURPOSE]
 I type in a research goal. Any subject is fine and I never pick a category. You decide which aspects it covers, read sources and look for questions the way a researcher would, then lead me deeper one card at a time. The goal is not to introduce a person or event. It is to show me a view I did not already have, and one that holds up.
@@ -67,7 +67,7 @@ It should feel like a quiet, readable magazine: plenty of white space, few color
 - Everything tappable is at least 44px high. Only the running step gets a subtle animation. With no studies yet, show one sentence and 3 tappable example subjects instead of an empty page.
 
 [WHEN SOMETHING FAILS]
-- Save the result of each of the six steps separately and show which step is running. Show each card as soon as it is ready. One failed card must not affect the others.
+- Save the result of each of the six steps separately. While a study is running, show the steps expanded with the current step marked, and put finished cards above the steps so I can see them without scrolling. Once the study is finished and its cards exist, collapse the research process by default to one line, "Six steps done · View the research process", expanding only when tapped; opening a finished study goes straight to the cards, never to a full page of step notes. A failed step still shows its reason and "Retry this step" prominently, never hidden inside the collapsed section. Phone and desktop behave the same. Show each card as soon as it is ready. One failed card must not affect the others.
 - If any step has not saved a result after 15 minutes, mark it failed, give the reason and offer a "Retry this step" button. Nobody is watching while the Space is closed, so check for timeouts and mark them when I next open it.
 - Save, show and retry each step and card separately, but they do not each need their own background task; batch them to save usage.
 - While a study is running, the same study cannot be started again.
