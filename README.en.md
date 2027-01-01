@@ -48,7 +48,7 @@ You need a Muse account. The free plan works, but it has a weekly limit and each
 - **Keep asking.** Each card has follow-up questions, and you can ask your own. Each answer becomes a new card.
 - **My bookshelf.** Upload your own books and papers. Every study checks them first.
 - **A "Too shallow" button.** Say what is shallow, and it redoes the card and remembers.
-- **Three languages.** Traditional Chinese, Simplified Chinese and English, set from your phone's language or switched by hand.
+- **Three languages.** Traditional Chinese, Simplified Chinese and English, set from your phone's language or switched by hand. The study you have open is then translated in full automatically.
 
 ## Install instructions for Muse
 
