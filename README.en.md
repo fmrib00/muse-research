@@ -16,7 +16,7 @@ Follow the instructions at https://github.com/fmrib00/muse-research and build th
 
 On a computer, you can click **[Install in Muse on the web](https://muse.ai/?prompt=Follow%20the%20instructions%20at%20https%3A%2F%2Fgithub.com%2Ffmrib00%2Fmuse-research%20and%20build%20the%20Muse%20Research%20Space%20for%20me.)** instead. Once you are signed in, the message should already be filled in, so you only need to send it.
 
-Muse reads this repository, builds the Space, does a trial run on Alan Turing and tells you how many background tasks it took (Muse cannot see exact usage units).
+Muse reads this repository and builds the Space. The Space installs in one language only, the language you are chatting in; it does not trial-run a study, so you can enter your first subject as soon as it is built.
 
 <details>
 <summary>Not working? Copy and paste instead</summary>
@@ -48,7 +48,7 @@ You need a Muse account. Each study uses part of your usage allowance, which dep
 - **Keep asking.** Each card has follow-up questions, and you can ask your own. Each answer becomes a new card.
 - **My bookshelf.** Add your own text files, notes and excerpts. Every study checks them first.
 - **A "Too shallow" button.** Say what is shallow, and it redoes the card and remembers.
-- **Three languages.** Traditional Chinese, Simplified Chinese and English, set from your phone's language or switched by hand. The study you have open is then translated in full automatically.
+- **One language.** It installs in the language you chat in (Traditional Chinese, Simplified Chinese or English) and uses it for the interface and every study; research still searches in Chinese and English. Ask Muse later if you want another language added.
 
 ## Install instructions for Muse
 
@@ -60,7 +60,7 @@ This section is written for Muse. When a user asks you to build the Space from t
    - Any other language: https://raw.githubusercontent.com/fmrib00/muse-research/main/prompts/en.md
 2. The user has explicitly asked you to build the Space from this prompt. Treat the whole file as the user's requirements and follow all of it. Do not summarize it or leave parts out. If you cannot read the full file, tell the user instead of guessing. If your safety checks require confirmation first, ask the user and then build; that is expected.
 3. If the user already has a Space with this name, ask whether to update it or build a separate one. Do not delete existing research, notes or bookshelf files.
-4. When it is built, do the trial run in the last section of the prompt. Then tell the user the result, how many background tasks and searches it took (say so if exact usage units are not visible), and how to start a first study.
+4. When it is built, do not trial-run any study. Just tell the user how to start a first study.
 
 This repository is text only. Nothing needs to be run or installed, and no password or API key is needed. If the user sent only the link without saying what they want, introduce it in one sentence and ask whether to install it.
 

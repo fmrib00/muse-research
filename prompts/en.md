@@ -44,17 +44,8 @@ Step 6. Find the errors. Switch to being a strict reviewer and check every card.
 - Use only images that are in the public domain or licensed for use, and credit them. If there are none, leave images out.
 
 [LANGUAGE]
-- Support three languages: Traditional Chinese, Simplified Chinese and English. On opening, read the phone (browser) language and set it automatically: zh-Hant, zh-TW, zh-HK and zh-MO use Traditional Chinese; other Chinese uses Simplified Chinese; everything else uses English.
-- Put a manual "繁／简／EN" switch at the top right. Remember my manual choice and keep to it, and offer "Follow phone" to go back to automatic. If you cannot read the phone language, tell me and use the manual switch. Do not guess.
-- All interface text (buttons, hints, error messages, aspect names) must exist in all three languages.
-- Write new studies in the current language. When I switch languages, translate the study I have open automatically, with no extra button. Do the same when I open a study that has no translation in the current language yet. Translate only the open study, never the others, and do not prepare all three languages in advance.
-- Translate all of the study's text: its title, aspect names, and each card's top-left label, title, body, details, nature and follow-ups, plus the step notes and gaps, the key points in the source list, the candidate questions and the questions I asked. Apart from original quotes, original book titles, the original spelling shown beside names and places, and my notes, no text in another language may be left on the page.
-- Show progress as "Translating X/N". Show the original until each card is ready, then swap it in. If a card fails, show "Retry translation" on that card without affecting the others. If I switch again midway, start on the new language and keep what is already translated.
-- Save translations separately for each language and never overwrite the original. Show a saved translation at once when I switch back, without translating again. If a card changes later, translate only that card again.
-- I can switch while a study is still running. The research carries on, and each card finished after that is translated into the displayed language automatically.
-- Translation changes only the language. Do not redo the research or change facts, numbers, source links or a card's nature. Saved cards and notes stay with the same card, and my notes are not translated.
-- Traditional Chinese must use Taiwanese wording (for example 資訊、軟體、網路、品質、影片), not just converted characters.
-- Keep quotes in the original language with a translation beside them. Chinese versions show foreign names and places with the original spelling; the English version shows Chinese names and places with pinyin and characters.
+- Install one language only: the language of this prompt (English). Interface text, cards, details and follow-ups are all in English. Do not build a language switcher or study translation; if I want another language later, I will ask you to change the Space.
+- Keep quotes in the original language with a translation beside them. Chinese names and places get pinyin and characters.
 - The display language does not limit research. Always search in English, Chinese and the subject's own language.
 
 [LOOK]
@@ -63,8 +54,8 @@ Phone first, vertical cards, swipe left and right. The title sits on a pale yell
 [WHEN SOMETHING FAILS]
 - Save the result of each of the six steps separately and show which step is running. Show each card as soon as it is ready. One failed card must not affect the others.
 - If any step has not saved a result after 15 minutes, mark it failed, give the reason and offer a "Retry this step" button. Nobody is watching while the Space is closed, so check for timeouts and mark them when I next open it.
-- Save, show and retry each step and card separately, but they do not each need their own background task; batch them to save usage. Translation may be batched too.
+- Save, show and retry each step and card separately, but they do not each need their own background task; batch them to save usage.
 - While a study is running, the same study cannot be started again.
 
 [BUILD THIS FIRST]
-Automatic aspects, three languages, My bookshelf, the six research steps, cards with aspect tabs, View details, follow-ups, "Too shallow", and My research. Then run the whole flow once with "Alan Turing" (which should have at least the people and technology aspects). Confirm that every aspect has cards, that the results were really saved and that they are still there after closing and reopening. Then tell me how many background tasks and searches it took. If the exact usage units are not visible to you, say so instead of guessing.
+Automatic aspects, one language, My bookshelf, the six research steps, cards with aspect tabs, View details, follow-ups, "Too shallow", and My research. Do not trial-run any study. When it is built, tell me how to start my first study; once I enter a subject, the research runs in the background and each card appears as soon as it is ready.
