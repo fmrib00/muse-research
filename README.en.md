@@ -42,6 +42,19 @@ You need a Muse account. Each study uses part of your usage allowance, which dep
 > [!NOTE]
 > This is a personal, unofficial project with no connection to Meta or Muse. The repository contains prompts only: no code, and no API key needed.
 
+## Screenshots
+
+<table>
+<tr>
+<td width="50%" valign="top" align="center"><img src="images/en/home.png" alt="Your studies, with aspects, the main question and the number of cards"><br><b>Home</b><br>Your studies, with aspects, the main question and the number of cards</td>
+<td width="50%" valign="top" align="center"><img src="images/en/cover-card.png" alt="Opens with the question most worth researching, with sources and follow-ups below"><br><b>Cover card</b><br>Opens with the question most worth researching, with sources and follow-ups below</td>
+</tr>
+<tr>
+<td width="50%" valign="top" align="center"><img src="images/en/disputed-card.png" alt="Each card shows whether it is fact, interpretation, disputed or inference"><br><b>Card labels</b><br>Each card shows whether it is fact, interpretation, disputed or inference</td>
+<td width="50%" valign="top" align="center"><img src="images/en/cross-aspect-card.png" alt="Connects what the separate aspects found"><br><b>Cross-aspect card</b><br>Connects what the separate aspects found</td>
+</tr>
+</table>
+
 ## How to update
 
 The bottom of the Space's home page shows its version. If there is none, it was installed before v1.3. If it is older than the current version above, send Muse this:
