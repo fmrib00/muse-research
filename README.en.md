@@ -2,7 +2,7 @@
 
 [繁體中文](README.md) · [简体中文](README.zh-CN.md) · English
 
-**Current version: v1.6** (2027-01-01) · [Changelog](#changelog)
+**Current version: v1.7** (2027-01-01) · [Changelog](#changelog)
 
 Send this repository link to Meta Muse and it builds your own research Space. Enter any subject and it reads sources, finds the questions worth asking, then leads you deeper one card at a time.
 
@@ -99,6 +99,7 @@ AI makes mistakes. The prompt reduces them but cannot remove them.
 
 ## Changelog
 
+- **v1.7** (2027-01-01): the "Your inference" label is now "Muse's inference", and old cards switch over on update.
 - **v1.6** (2027-01-01): above the cards, the study page keeps only the title, one row of aspect tabs and one collapsed research process line, with the reasons for each aspect inside it; study titles are written correctly rather than copied from the input; earlier studies follow the new layout too.
 - **v1.5** (2027-01-01): every content card shows its nature (fact, scholar's interpretation, disputed, your inference) in the title area, and old cards get the label on update; the unexplained "1/1" is gone from the home page.
 - **v1.4** (2027-01-01): once a study is finished, the six-step process collapses by default; opening a study goes straight to the cards, with the process one tap away; while a study runs, finished cards sit above the steps.
